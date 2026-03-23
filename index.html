@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, user-scalable=yes">
+  <title>STARLIGHT PUB</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="menu-container">
+  <div class="pub-header">
+    <div class="title-section">
+      <h1>🍺STARLIGHT PUB</h1>
+      <p>street food · craft beer · signature cocktails · premium spirits</p>
+    </div>
+    <div class="admin-tools">
+      <button class="btn-icon" id="exportBtn">N/A</button>
+      <button class="btn-icon" id="importBtn">N/A</button>
+      <button class="btn-admin" id="openAdminBtn">🔐 Admin</button>
+    </div>
+  </div>
+
+  <div class="categories-nav" id="categoryTabs"></div>
+  <div id="itemsContainer" class="items-grid"></div>
+</div>
+
+<!-- Login Modal -->
+<div id="loginModal" class="modal">
+  <div class="modal-content login-modal">
+    <div class="modal-header">
+      <h2>🔒 Admin Access</h2>
+      <button class="close-modal" id="closeLoginBtn">&times;</button>
+    </div>
+    <div class="form-group">
+      <label>Username</label>
+      <input type="text" id="loginUsername" placeholder="admin">
+    </div>
+    <div class="form-group">
+      <label>Password</label>
+      <input type="password" id="loginPassword" placeholder="••••••">
+    </div>
+    <button class="login-btn" id="submitLoginBtn">Login to Edit Menu</button>
+    <div id="loginError" class="error-msg"></div>
+  </div>
+</div>
+
+<!-- Admin Panel Modal -->
+<div id="adminModal" class="modal">
+  <div class="modal-content">
+    <div class="modal-header">
+      <h2>🍽️ Menu Manager full control</h2>
+      <button class="close-modal" id="closeModalBtn">&times;</button>
+    </div>
+    <div class="admin-actions">
+      <button class="admin-btn" id="resetDefaultBtn">⟳ Reset to default menu</button>
+      <button class="admin-btn primary" id="saveMenuBtn">💾 Save changes & update</button>
+    </div>
+    <div id="adminPanelDynamic"></div>
+    <div style="margin-top: 1rem; text-align: right;">
+      <small style="color:#aa9988;">✨ Edit categories, rename items, upload images changes stored in your browser</small>
+    </div>
+  </div>
+</div>
+
+<!-- Product Detail Modal -->
+<div id="productModal" class="product-modal">
+  <div class="product-modal-content">
+    <img id="modalImg" class="product-modal-img" src="" alt="">
+    <div class="product-modal-body">
+      <div class="product-modal-header">
+        <h3 id="modalName"></h3>
+        <button class="close-product-modal" id="closeProductModalBtn">&times;</button>
+      </div>
+      <div class="product-price" id="modalPrice"></div>
+      <div class="product-description" id="modalDesc"></div>
+      <div class="product-meta" id="modalMeta"></div>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
